@@ -24,14 +24,9 @@ trainer[agent_id]에서는 Algorithm을 Assign한다.
 `from algorithms.algorithm.mappoPolicy import MAPPOAgentPolicy as Policy`
 
 
-`policy = Policy(self.all_args,`
-
-			`self.envs.observation_space[agent_id],`
-
-			`share_observation_space,`
-
-			`self.envs.action_space[agent_id],`
-
-			`agent_id,`
-
-			`device = self.device)`
+`policy = Policy(self.all_args,
+			self.envs.observation_space[agent_id],
+			share_observation_space,
+			self.envs.action_space[agent_id],
+			agent_id,
+			device = self.device)`
