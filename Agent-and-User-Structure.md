@@ -20,4 +20,5 @@ runner.py에서 env로부터 받은 action, state, reward를 통해서 학습을
 trainer[agent_id]에서는 Algorithm을 Assign한다. 
 
 `from algorithms.mappo import MAPPOAgentTrainer as TrainAlgo`
+
 `from algorithms.algorithm.mappoPolicy import MAPPOAgentPolicy as Policy`
