@@ -7,6 +7,12 @@ Agent의 Network는 Actor과 Critic이 존재한다.
 RNNLayer를 사용한다.
 
 
+# Association Constraints
+
+UAV는 모든 User와 Association을 동시에 맺을 수는 없다 (Q_m[n] = 4)
+
+MBS는 모두와 가능하다. (Q_b[n] = Num_User)
+
 
 # action_out
 
